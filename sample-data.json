@@ -1,0 +1,8 @@
+{
+  "records": [
+    {"id": "user_001", "name": "Alex", "role": "developer"},
+    {"id": "user_002", "name": "Sam", "role": "designer"},
+    {"id": "user_001", "name": "Alex Duplicate", "role": "developer"},
+    {"id": "invalid id!", "name": "Invalid Record"}
+  ]
+}
